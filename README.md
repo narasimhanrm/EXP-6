@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| *Name:* | Cheranraj MD| *Reg. No.:* | 26013124 |
+| *Name:* | NARASIMHAN RM | *Reg. No.:* | 26019371 |
 |---|---|---|---|
 
 ---
